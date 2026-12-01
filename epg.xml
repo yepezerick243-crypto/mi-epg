@@ -2806,11 +2806,8 @@
         </rating>
     </programme>
     <programme start="20261205063000 -0500" stop="20261205070000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20261205070000 -0500" stop="20261205073000 -0500" channel="Telemundo.us">
         <title lang="es">Wild Child</title>
@@ -2846,7 +2843,7 @@
     </programme>
     <programme start="20261205092500 -0500" stop="20261205113000 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
-        <desc lang="es">Desde Red Bull Arena, en Leipzig, Alemania.</desc>
+        <desc lang="es">Acción de la jornada 12 de la Bundesliga 2026-27. Leipzig busca el liderato y Mainz 05 su segunda victoria al hilo.</desc>
     </programme>
     <programme start="20261205113000 -0500" stop="20261205115500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
@@ -2865,7 +2862,11 @@
         <desc lang="es">Desde el estadio Diego Armando Maradona, en Nápoles, Italia.</desc>
     </programme>
     <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="Telemundo.us">
-        <title lang="es">Lo mejor de Leyla</title>
+        <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
+        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
     </programme>
     <programme start="20261205180000 -0500" stop="20261205183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
@@ -2893,6 +2894,148 @@
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
     </programme>
     <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo en la noche</title>
+        <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
+    </programme>
+    <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="Telemundo.us">
+        <title lang="es">El pelotazo</title>
+        <desc lang="es">La nueva e innovadora apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y polémica. Seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2025/05/01/22352395_omni_el_pelotazo_500x500_t.com_thumbnail.jpg" />
+        <url>https://www.telemundo.com/deportes/el-pelotazo</url>
+    </programme>
+    <programme start="20261206003000 -0500" stop="20261206013000 -0500" channel="Telemundo.us">
+        <title lang="es">El Doctor del Pueblo</title>
+        <desc lang="es">José Gregorio Hernández, mejor conocido como "El Doctor del Pueblo" interviene en las situaciones más complicadas para traer una lección de vida. Un tributo a la fe y a la humanidad.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2023/11/06/31905674302-1080pnbcstations_0.jpg" />
+        <url>https://www.telemundo.com/shows/el-doctor-del-pueblo</url>
+    </programme>
+    <programme start="20261206013000 -0500" stop="20261206023000 -0500" channel="Telemundo.us">
+        <title lang="es">Acércate a Rocío</title>
+        <desc lang="es">Bertha denuncia que su vecina Guadalupe somete a su madre, una adulta mayor con serias limitaciones, al obligarla a trabajar, quitarle su pensión y utilizarla como cuidadora de sus hijos.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261206023000 -0500" stop="20261206050000 -0500" channel="Telemundo.us">
+        <title lang="es">Real Steel</title>
+        <desc lang="es">Un promotor de boxeo y su hijo se unen de mala gana para construir y entrenar a un robot peleador que pelee por el campeonato.</desc>
+    </programme>
+    <programme start="20261206050000 -0500" stop="20261206053000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Papote tiene un bar y emplea a menores que beban cerveza sin alcohol para atraer a más clientes. Por otro lado, Andrea contrató a Yamir, una médium, quien solo la toca con intenciones sexuales.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261206053000 -0500" stop="20261206060000 -0500" channel="Telemundo.us">
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
+    </programme>
+    <programme start="20261206060000 -0500" stop="20261206063000 -0500" channel="Telemundo.us">
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
+    </programme>
+    <programme start="20261206063000 -0500" stop="20261206070000 -0500" channel="Telemundo.us">
+        <title lang="es">La Dr. Polo vida sin límites</title>
+        <desc lang="es">Ana María Polo revela su secreto para vivir sin límites. Acompáñala junto al Dr. Ramos mientras exploran la ciencia detrás del alivio natural. Además, comparten historias inspiradoras de personas reales que recuperan sus vidas.</desc>
+    </programme>
+    <programme start="20261206070000 -0500" stop="20261206073000 -0500" channel="Telemundo.us">
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
+    </programme>
+    <programme start="20261206073000 -0500" stop="20261206080000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261206080000 -0500" stop="20261206083000 -0500" channel="Telemundo.us">
+        <title lang="es">Mutual of Omaha's Wild Kingdom Protecting the Wild</title>
+        <desc lang="es">Los Grandes Lagos de América del Norte contienen el 20% del agua dulce del planeta. Peter y la Dra. Rae descubren sus tesoros escondidos como los peces ancestrales y los chorlitejos silbadores.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261206083000 -0500" stop="20261206090000 -0500" channel="Telemundo.us">
+        <title lang="es">Mutual of Omaha's Wild Kingdom Protecting the Wild</title>
+        <desc lang="es">Una misión para salvar al lobo mexicano reúne a científicos y conservacionistas que monitorean manadas silvestres e incorporan cachorros criados en cautiverio para fortalecer la especie.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261206090000 -0500" stop="20261206092500 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20261206092500 -0500" stop="20261206112500 -0500" channel="Telemundo.us">
+        <title lang="es">Bundesliga Soccer</title>
+        <desc lang="es">Acción de la jornada 12 de la Bundesliga 2026-27. Schalke busca alejarse del descenso y Dortmund retener el liderato.</desc>
+    </programme>
+    <programme start="20261206112500 -0500" stop="20261206133000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 14 de la temporada 2026-27 de la Premier League. Tottenham Hotspur se enfrenta a Arsenal. Desde el estadio Tottenham Hotspur.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20261206133000 -0500" stop="20261206140000 -0500" channel="Telemundo.us">
+        <title lang="es">3er Tiempo</title>
+        <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
+    </programme>
+    <programme start="20261206140000 -0500" stop="20261206143000 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20261206143000 -0500" stop="20261206170000 -0500" channel="Telemundo.us">
+        <title lang="es">Italian Serie A Soccer</title>
+        <desc lang="es">Desde el estadio Giuseppe Meazza, en Milán, Italia.</desc>
+    </programme>
+    <programme start="20261206170000 -0500" stop="20261206180000 -0500" channel="Telemundo.us">
+        <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
+        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261206180000 -0500" stop="20261206183000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261206183000 -0500" stop="20261206190000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+    </programme>
+    <programme start="20261206190000 -0500" stop="20261206203000 -0500" channel="Telemundo.us">
+        <title lang="es">Juego de villanos</title>
+        <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
+    </programme>
+    <programme start="20261206203000 -0500" stop="20261206210000 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20261206210000 -0500" stop="20261206230000 -0500" channel="Telemundo.us">
+        <title lang="es">Liga MX Soccer</title>
+        <desc lang="es">Cobertura de los partidos de la Liga MX.</desc>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261206230000 -0500" stop="20261206233000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+    </programme>
+    <programme start="20261206233000 -0500" stop="20261207000000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo en la noche</title>
         <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
