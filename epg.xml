@@ -1960,14 +1960,12 @@
     <programme start="20261201003000 -0500" stop="20261201013000 -0500" channel="Telemundo.us">
         <title lang="es">Uzak Sehir</title>
         <desc lang="es">Alya llega a Albora para enterrar a su esposo y se enfrenta, por primera vez, a una poderosa familia impulsada por la venganza. Proteger a su hijo Deniz y recuperar su libertad no será fácil.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-08/559380/LDTS2ProgramingGuideImage220x228-1-a47e54_1fbe2053e29d7ed5913c2971f0135d144f31bd67.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2025/03/11/telemundo-logo_0.jpg" />
         <url>https://www.telemundo.com/shows/lejos-de-ti</url>
     </programme>
     <programme start="20261201013000 -0500" stop="20261201020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Sin saberlo, dos parejas se casan el mismo día y la fiesta es en el mismo lugar, pero solo había un banquete para compartir. Lo que debió ser una celebración terminó en una pelea.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2002,8 +2000,6 @@
     <programme start="20261201050000 -0500" stop="20261201053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Sofía acusa a la hija de Patricia de violación y lo publica en Internet.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2116,8 +2112,6 @@
     <programme start="20261201190000 -0500" stop="20261201210000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261201210000 -0500" stop="20261201220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
@@ -2163,8 +2157,6 @@
     <programme start="20261202013000 -0500" stop="20261202020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Juan Carlos se encontró con el asesino de su hijo, quien fue absuelto del crimen, y le dio una paliza.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2199,8 +2191,6 @@
     <programme start="20261202050000 -0500" stop="20261202053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Oslenin paga las consecuencias del comportamiento racista y abusador de su hermano Ricardo.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2313,15 +2303,13 @@
     <programme start="20261202190000 -0500" stop="20261202210000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261202210000 -0500" stop="20261202220000 -0500" channel="Telemundo.us">
         <title lang="es">94th Annual Christmas in Rockefeller Center</title>
     </programme>
     <programme start="20261202220000 -0500" stop="20261202230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Cino, un niño que protege a Leyla, recibe como castigo una quemadura por ayudarla. Años después, se hace llamar Ela y el odio aviva su sed de venganza ante un pasado que nunca dejó atrás.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2346,7 +2334,7 @@
     </programme>
     <programme start="20261203003000 -0500" stop="20261203013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Cino, un niño que protege a Leyla, recibe como castigo una quemadura por ayudarla. Años después, se hace llamar Ela y el odio aviva su sed de venganza ante un pasado que nunca dejó atrás.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2354,8 +2342,6 @@
     <programme start="20261203013000 -0500" stop="20261203020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2390,8 +2376,6 @@
     <programme start="20261203050000 -0500" stop="20261203053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Gladis acusa a Juan de ser un monstruo porque siendo veterinario, experimentaba con seres humanos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2504,8 +2488,6 @@
     <programme start="20261203190000 -0500" stop="20261203210000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261203210000 -0500" stop="20261203220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
@@ -2518,7 +2500,7 @@
     </programme>
     <programme start="20261203220000 -0500" stop="20261203230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Leyla ata cabos y descubre más de lo que creía. Su fortaleza crece, promete no tener clemencia e ignora las advertencias de Guzide, quien la rescató y también conoce el lado más oscuro de Nur.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2543,7 +2525,7 @@
     </programme>
     <programme start="20261204003000 -0500" stop="20261204013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Leyla ata cabos y descubre más de lo que creía. Su fortaleza crece, promete no tener clemencia e ignora las advertencias de Guzide, quien la rescató y también conoce el lado más oscuro de Nur.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2551,8 +2533,6 @@
     <programme start="20261204013000 -0500" stop="20261204020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El esposo de Mariana murió en un incendio y su nueva pareja le reclama porque sus hijos no lo quieren.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2587,8 +2567,6 @@
     <programme start="20261204050000 -0500" stop="20261204053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Una madre pierde la custodia de sus hijos porque su esposo hace peligrosos videos de bromas con ellos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2701,8 +2679,6 @@
     <programme start="20261204190000 -0500" stop="20261204210000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
@@ -2715,7 +2691,7 @@
     </programme>
     <programme start="20261204220000 -0500" stop="20261204230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Civan confirma las sospechas de Ela. Nego, el dueño del vertedero, visita a Nur y le dice que Leyla sigue viva, lo que la lleva a buscar a Guzide. Tufan recuerda cómo ella se hizo su esposa.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2740,7 +2716,7 @@
     </programme>
     <programme start="20261205003000 -0500" stop="20261205013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
-        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <desc lang="es">Civan confirma las sospechas de Ela. Nego, el dueño del vertedero, visita a Nur y le dice que Leyla sigue viva, lo que la lleva a buscar a Guzide. Tufan recuerda cómo ella se hizo su esposa.</desc>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2748,8 +2724,6 @@
     <programme start="20261205013000 -0500" stop="20261205020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Odette adoptó a Claudia, la hija de su amiga, pero descubrió que en realidad es su verdadera madre.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2784,8 +2758,6 @@
     <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2799,8 +2771,6 @@
     <programme start="20261205060000 -0500" stop="20261205063000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Leyanis fue a visitar a su papá y por culpa de la aerolínea se perdió en la terminal. Por otro lado, Andrea quiere que su esposo se declare inhabilitado por un problema en la pierna.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -2871,8 +2841,6 @@
     <programme start="20261205180000 -0500" stop="20261205183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2880,6 +2848,8 @@
     <programme start="20261205183000 -0500" stop="20261205190000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261205190000 -0500" stop="20261205210000 -0500" channel="Telemundo.us">
         <title lang="es">Dateline</title>
@@ -2892,6 +2862,8 @@
     <programme start="20261205230000 -0500" stop="20261205233000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo en la noche</title>
@@ -2907,9 +2879,12 @@
     </programme>
     <programme start="20261206003000 -0500" stop="20261206013000 -0500" channel="Telemundo.us">
         <title lang="es">El Doctor del Pueblo</title>
-        <desc lang="es">José Gregorio Hernández, mejor conocido como "El Doctor del Pueblo" interviene en las situaciones más complicadas para traer una lección de vida. Un tributo a la fe y a la humanidad.</desc>
+        <desc lang="es">Emmanuel es un deportista destacado y orgullo de su padre enfermo, pero al saber que su hijo es gay, lo rechaza como su donante de sangre. José Gregorio Hernández mantiene su esperanza de vida.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2023/11/06/31905674302-1080pnbcstations_0.jpg" />
         <url>https://www.telemundo.com/shows/el-doctor-del-pueblo</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
     </programme>
     <programme start="20261206013000 -0500" stop="20261206023000 -0500" channel="Telemundo.us">
         <title lang="es">Acércate a Rocío</title>
@@ -2925,8 +2900,6 @@
     <programme start="20261206050000 -0500" stop="20261206053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Papote tiene un bar y emplea a menores que beban cerveza sin alcohol para atraer a más clientes. Por otro lado, Andrea contrató a Yamir, una médium, quien solo la toca con intenciones sexuales.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -3004,8 +2977,6 @@
     <programme start="20261206180000 -0500" stop="20261206183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3013,12 +2984,12 @@
     <programme start="20261206183000 -0500" stop="20261206190000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261206190000 -0500" stop="20261206203000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261206203000 -0500" stop="20261206210000 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
@@ -3026,14 +2997,13 @@
     </programme>
     <programme start="20261206210000 -0500" stop="20261206230000 -0500" channel="Telemundo.us">
         <title lang="es">Liga MX Soccer</title>
-        <desc lang="es">Cobertura de los partidos de la Liga MX.</desc>
-        <rating>
-            <value>TVPG</value>
-        </rating>
+        <desc lang="es">Acción de la semifinal de vuelta del Torneo Apertura 2026.</desc>
     </programme>
     <programme start="20261206230000 -0500" stop="20261206233000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261206233000 -0500" stop="20261207000000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo en la noche</title>
