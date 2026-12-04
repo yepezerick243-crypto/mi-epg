@@ -2747,6 +2747,8 @@
     <programme start="20261205003000 -0500" stop="20261205013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Civan confirma las sospechas de Ela. Nego, el dueño del vertedero, visita a Nur y le dice que Leyla sigue viva, lo que la lleva a buscar a Guzide. Tufan recuerda cómo ella se hizo su esposa.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2754,6 +2756,8 @@
     <programme start="20261205013000 -0500" stop="20261205020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Odette adoptó a Claudia, la hija de su amiga, pero descubrió que en realidad es su verdadera madre.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2788,6 +2792,8 @@
     <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2801,6 +2807,8 @@
     <programme start="20261205060000 -0500" stop="20261205063000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Leyanis fue a visitar a su papá y por culpa de la aerolínea se perdió en la terminal. Por otro lado, Andrea quiere que su esposo se declare inhabilitado por un problema en la pierna.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -2844,6 +2852,8 @@
     <programme start="20261205092500 -0500" stop="20261205113000 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
         <desc lang="es">Acción de la jornada 12 de la Bundesliga 2026-27. Leipzig busca el liderato y Mainz 05 su segunda victoria al hilo.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596176/Bundesliga-4aa381_782d99569640224d2d9a165ae827cee51036d021.jpg" />
+        <url>https://www.telemundo.com/deportes/bundesliga</url>
     </programme>
     <programme start="20261205113000 -0500" stop="20261205115500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
@@ -2864,6 +2874,8 @@
     <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -2871,6 +2883,8 @@
     <programme start="20261205180000 -0500" stop="20261205183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3037,7 +3051,7 @@
     </programme>
     <programme start="20261206210000 -0500" stop="20261206230000 -0500" channel="Telemundo.us">
         <title lang="es">Liga MX Soccer</title>
-        <desc lang="es">Acción de la semifinal de vuelta del Torneo Apertura 2026.</desc>
+        <desc lang="es">Acción de la semifinal de vuelta del Torneo Apertura 2026. Todo se define en el Akron tras empatar sin anotaciones en el Gigante de Acero.</desc>
     </programme>
     <programme start="20261206230000 -0500" stop="20261206233000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
