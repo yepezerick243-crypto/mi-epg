@@ -3359,7 +3359,7 @@
     </programme>
     <programme start="20261208190000 -0500" stop="20261208210000 -0500" channel="Telemundo.us">
         <title lang="es">Exatlón Estados Unidos</title>
-        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <desc lang="es">Los emblemáticos equipos, rojos y azules, con medallistas olímpicos, atletas profesionales y campeones internacionales, se enfrentan en una feroz competencia que lleva la adrenalina al límite.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
         <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
         <rating>
@@ -3403,8 +3403,6 @@
     <programme start="20261209003000 -0500" stop="20261209013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Tufan recuerda que su familia, al descubrir que mató al padre de Leyla, decidió guardar el secreto. Nur insiste en investigar más a Ela, pero ella recurre a Guzide en busca de ayuda.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3412,8 +3410,6 @@
     <programme start="20261209013000 -0500" stop="20261209020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Augusto y Angélica no saben qué hacer, si decirle la verdad y que viva intensamente el tiempo que le queda o que nunca sepa que sufre de una enfermedad pulmonar degenerativa.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3448,8 +3444,6 @@
     <programme start="20261209050000 -0500" stop="20261209053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Conni quiere divorciarse de Alejandro, lo culpa tras haber estado presa durante seis meses por tráfico de marihuana, la detienen por posesión de droga en su automóvil y ella no sabía.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3578,8 +3572,6 @@
     <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Civan confiesa a Ela que está enamorado de ella porque le recuerda a su amor de infancia. Guzide intenta silenciar a Nego. Nur y Mali buscan confirmar si Leyla realmente está muerta.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
