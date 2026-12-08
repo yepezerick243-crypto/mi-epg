@@ -3059,8 +3059,6 @@
     <programme start="20261207013000 -0500" stop="20261207020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Melissa busca recuperar a su hijo, a quien le arrebataron al nacer hace ocho años. Raúl lo adoptó y acordó devolverlo al padre biológico, quien es un capo y está a punto de salir de prisión.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3072,8 +3070,6 @@
     <programme start="20261207050000 -0500" stop="20261207053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Jazmín está obsesionada con su padrastro y desde que era menor de edad lo seducía y se le colaba en la cama, pero José nunca ha cedido a sus insinuaciones ni chantajes, y por no ceder, ahora está a punto de ser deportado.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3094,6 +3090,8 @@
     <programme start="20261207070000 -0500" stop="20261207080000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo AHORA</title>
         <desc lang="es">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261207080000 -0500" stop="20261207113000 -0500" channel="Telemundo.us">
         <title lang="es">Hoy día</title>
@@ -3185,8 +3183,6 @@
     <programme start="20261207190000 -0500" stop="20261207210000 -0500" channel="Telemundo.us">
         <title lang="es">Juego de villanos</title>
         <desc lang="es">Dieciocho villanos icónicos compiten por el título de "El Emperador de los Villanos" y 200 mil dólares. Entre desafíos, inmunidades, alianzas y traiciones, solo uno alcanza la cima.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/juego-de-villanos</url>
     </programme>
     <programme start="20261207210000 -0500" stop="20261207220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
@@ -3200,8 +3196,6 @@
     <programme start="20261207220000 -0500" stop="20261207230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Nur recuerda cómo se deshizo de la prometida de Tufan y logró tentarlo. La historia de Civan conmueve a todos. Guzide desmiente a Nego, pero Nur no le cree y pide a Mali que se encargue.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3227,8 +3221,6 @@
     <programme start="20261208003000 -0500" stop="20261208013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Nur recuerda cómo se deshizo de la prometida de Tufan y logró tentarlo. La historia de Civan conmueve a todos. Guzide desmiente a Nego, pero Nur no le cree y pide a Mali que se encargue.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3236,8 +3228,6 @@
     <programme start="20261208013000 -0500" stop="20261208020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">José pide que su hermana interne a su hijo esquizofrénico porque es peligroso, ella califica como accidente lo ocurrido.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3272,8 +3262,6 @@
     <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Sofía no soporta las continuas peleas entre su padre y su madrastra que ocurren frente a ella, por eso exige que abandonen la casa para poder vivir en paz y armonía.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3293,6 +3281,8 @@
     <programme start="20261208070000 -0500" stop="20261208080000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo AHORA</title>
         <desc lang="es">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261208080000 -0500" stop="20261208113000 -0500" channel="Telemundo.us">
         <title lang="es">Hoy día</title>
@@ -3402,8 +3392,6 @@
     <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Tufan recuerda que su familia, al descubrir que mató al padre de Leyla, decidió guardar el secreto. Nur insiste en investigar más a Ela, pero ella recurre a Guzide en busca de ayuda.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -3495,6 +3483,8 @@
     <programme start="20261209070000 -0500" stop="20261209080000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo AHORA</title>
         <desc lang="es">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261209080000 -0500" stop="20261209113000 -0500" channel="Telemundo.us">
         <title lang="es">Hoy día</title>
@@ -3697,6 +3687,8 @@
     <programme start="20261210070000 -0500" stop="20261210080000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo AHORA</title>
         <desc lang="es">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261210080000 -0500" stop="20261210113000 -0500" channel="Telemundo.us">
         <title lang="es">Hoy día</title>
@@ -3899,6 +3891,8 @@
     <programme start="20261211070000 -0500" stop="20261211080000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo AHORA</title>
         <desc lang="es">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261211080000 -0500" stop="20261211113000 -0500" channel="Telemundo.us">
         <title lang="es">Hoy día</title>
@@ -4160,6 +4154,8 @@
     <programme start="20261212183000 -0500" stop="20261212190000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261212190000 -0500" stop="20261212210000 -0500" channel="Telemundo.us">
         <title lang="es">Dateline</title>
@@ -4172,6 +4168,8 @@
     <programme start="20261212230000 -0500" stop="20261212233000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo fin de semana</title>
         <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261212233000 -0500" stop="20261212235800 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo en la noche</title>
