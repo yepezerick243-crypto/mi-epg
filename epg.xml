@@ -5255,4 +5255,171 @@
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
         <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
     </programme>
+    <programme start="20261219000000 -0500" stop="20261219003000 -0500" channel="Telemundo.us">
+        <title lang="es">El pelotazo</title>
+        <desc lang="es">La nueva e innovadora apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y polémica. Seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2025/05/01/22352395_omni_el_pelotazo_500x500_t.com_thumbnail.jpg" />
+        <url>https://www.telemundo.com/deportes/el-pelotazo</url>
+    </programme>
+    <programme start="20261219003000 -0500" stop="20261219013000 -0500" channel="Telemundo.us">
+        <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
+        <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219013000 -0500" stop="20261219020000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Milady tiene una condición que hace que todo su cuerpo huela a pescado. Su pareja, por amor, se eliminó el olfato, que es su medio de trabajo. Ella le pagó siendo infiel.</desc>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261219020000 -0500" stop="20261219030000 -0500" channel="Telemundo.us">
+        <title lang="es">En casa con Telemundo</title>
+        <desc lang="es">Una oferta ligera, de formato accesible y familiar que incluye entrevistas con estrellas y buenas noticias.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/03/08/ecct_programing_guide_image_220x228_telemundo.png" />
+        <url>https://www.telemundo.com/shows/en-casa-con-telemundo</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261219030000 -0500" stop="20261219040000 -0500" channel="Telemundo.us">
+        <title lang="es">En casa con Telemundo</title>
+        <desc lang="es">Una oferta ligera, de formato accesible y familiar que incluye entrevistas con estrellas y buenas noticias.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/03/08/ecct_programing_guide_image_220x228_telemundo.png" />
+        <url>https://www.telemundo.com/shows/en-casa-con-telemundo</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261219040000 -0500" stop="20261219050000 -0500" channel="Telemundo.us">
+        <title lang="es">La mesa caliente</title>
+        <desc lang="es">Un equipo de mujeres audaces y empoderadas debate desde diversas perspectivas sobre el entretenimiento y los temas más candentes y controversiales que afectan a la comunidad latina en Estados Unidos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2022/02/23/la-mesa-caliente-telemundo.jpeg" />
+        <url>https://www.telemundo.com/shows/la-mesa-caliente</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219050000 -0500" stop="20261219053000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Omar y Luis eran un matrimonio feliz, con un hijo, hasta que descubrieron un secreto aterrador.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219053000 -0500" stop="20261219060000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo en la noche</title>
+        <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
+    </programme>
+    <programme start="20261219060000 -0500" stop="20261219063000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Dos parejas eran muy amigas, uno de ellos muere víctima de un disparo, y descubren una infidelidad. La viuda exige compensación económica por los daños ocasionados.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219063000 -0500" stop="20261219070000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261219070000 -0500" stop="20261219073000 -0500" channel="Telemundo.us">
+        <title lang="es">Wild Child</title>
+        <desc lang="es">Entre bosques nubosos y cumbres alpinas, descubre especies de altura como el panda rojo y el escaso gorila de montaña, habitantes de algunos de los entornos más exigentes del planeta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261219073000 -0500" stop="20261219080000 -0500" channel="Telemundo.us">
+        <title lang="es">Earth Odyssey With Dylan Dreyer</title>
+        <desc lang="es">En los Alpes, las crías de los animales sortean acantilados escarpados y climas extremos hasta la llegada de la primavera, cuando exploran su entorno y reciben la nueva estación con alegría.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261219080000 -0500" stop="20261219083000 -0500" channel="Telemundo.us">
+        <title lang="es">Harlem Globetrotters: Play It Forward</title>
+        <desc lang="es">Hammer lleva su lanzamiento a nuevas alturas. Wham y TNT rinden homenaje a un legendario entrenador del equipo. Los Trotamundos juegan con varios campeones de ligas menores en Washington D.C.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261219083000 -0500" stop="20261219090000 -0500" channel="Telemundo.us">
+        <title lang="es">The Great American Journey</title>
+        <desc lang="es">Descubre cómo los estadounidenses fortalecen la identidad nacional mediante tradiciones compartidas, desde el National Mall y el puente Golden Gate hasta la cultura automovilística y el jazz.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261219090000 -0500" stop="20261219092500 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20261219092500 -0500" stop="20261219113000 -0500" channel="Telemundo.us">
+        <title lang="es">Bundesliga Soccer</title>
+        <desc lang="es">Desde BayArena, en Leverkusen, Alemania.</desc>
+    </programme>
+    <programme start="20261219113000 -0500" stop="20261219122500 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20261219122500 -0500" stop="20261219143000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 16 de la temporada 2026-27 de la Premier League. Liverpool se enfrenta a Tottenham Hotspur. Desde el estadio Anfield.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20261219143000 -0500" stop="20261219170000 -0500" channel="Telemundo.us">
+        <title lang="es">Italian Serie A Soccer</title>
+        <desc lang="es">Desde el Estadio Olímpico de Roma, en Italia.</desc>
+    </programme>
+    <programme start="20261219170000 -0500" stop="20261219180000 -0500" channel="Telemundo.us">
+        <title lang="es">Acércate a Rocío</title>
+        <desc lang="es">Carlos acusa a Esperanza de entrometerse en la relación entre él y su abuelo, asegura que tuvo que mudarse de la casa. Ella pasó de ser la trabajadora doméstica a convertirse en su novia.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219180000 -0500" stop="20261219183000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Oscar exige invalidar la adopción de su hijo para llevárselo a Canadá. Frida, la madre biológica del bebé, firmó un contrato de vientre en alquiler con José Luis a espaldas del padre del menor.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261219183000 -0500" stop="20261219190000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20261219190000 -0500" stop="20261219210000 -0500" channel="Telemundo.us">
+        <title lang="es">Candy Cane Lane</title>
+        <desc lang="es">Un hombre se impone la misión de ganar el concurso navideño anual de decoración de casas de su vecindario, e inadvertidamente hace un trato con una traviesa elfa que trae a la vida los 12 días de Navidad.</desc>
+    </programme>
+    <programme start="20261219210000 -0500" stop="20261219230000 -0500" channel="Telemundo.us">
+        <title lang="es">Dr. Seuss' How the Grinch Stole Christmas</title>
+        <desc lang="es">Basada en el clásico del Dr. Seuss, sobre un villano que programa arruinar la Navidad para los residentes de Whoville.</desc>
+        <rating>
+            <value>tv-pg</value>
+        </rating>
+    </programme>
+    <programme start="20261219230000 -0500" stop="20261219233000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20261219233000 -0500" stop="20261220000000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo en la noche</title>
+        <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
+    </programme>
 </tv>
