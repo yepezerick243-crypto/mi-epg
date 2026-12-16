@@ -4632,7 +4632,7 @@
     </programme>
     <programme start="20261215190000 -0500" stop="20261215210000 -0500" channel="Telemundo.us">
         <title lang="es">Exatlón Estados Unidos</title>
-        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <desc lang="es">Entre lamentos y celebraciones, los equipos llegan a la Villa y al Campamento. Juliana expresa sus sentimientos mientras Addy da su opinión sobre Caterine, quien se defiende y no da tregua.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
         <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
         <rating>
@@ -5323,11 +5323,8 @@
         </rating>
     </programme>
     <programme start="20261219063000 -0500" stop="20261219070000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20261219070000 -0500" stop="20261219073000 -0500" channel="Telemundo.us">
         <title lang="es">Wild Child</title>
@@ -5363,7 +5360,7 @@
     </programme>
     <programme start="20261219092500 -0500" stop="20261219113000 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
-        <desc lang="es">Desde BayArena, en Leverkusen, Alemania.</desc>
+        <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Leverkusen busca el liderato y Frankfurt puestos de UEFA Champions League.</desc>
     </programme>
     <programme start="20261219113000 -0500" stop="20261219122500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
@@ -5467,29 +5464,20 @@
         </rating>
     </programme>
     <programme start="20261220053000 -0500" stop="20261220060000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
     </programme>
     <programme start="20261220060000 -0500" stop="20261220063000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20261220063000 -0500" stop="20261220070000 -0500" channel="Telemundo.us">
         <title lang="es">My Biotin: Avance en belleza, cabello con más volumen, piel más suave</title>
         <desc lang="es">Descubra por qué tantas personas eligen esta avanzada fórmula de belleza con una biotina de última generación diseñada para apoyar un cabello más abundante, una piel saludable y uñas hermosas.</desc>
     </programme>
     <programme start="20261220070000 -0500" stop="20261220073000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
     </programme>
     <programme start="20261220073000 -0500" stop="20261220080000 -0500" channel="Telemundo.us">
         <title lang="es">Paid Programming</title>
@@ -5518,7 +5506,7 @@
     </programme>
     <programme start="20261220092500 -0500" stop="20261220112500 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
-        <desc lang="es">Desde el Europa-Park Stadion, en Friburgo, Alemania.</desc>
+        <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Freiburg busca el liderato y Stuttgart su segunda victoria al hilo.</desc>
     </programme>
     <programme start="20261220112500 -0500" stop="20261220133000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -5558,7 +5546,7 @@
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
         <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
-    <programme start="20261220190000 -0500" stop="20261220210000 -0500" channel="Telemundo.us">
+    <programme start="20261220190000 -0500" stop="20261220210800 -0500" channel="Telemundo.us">
         <title lang="es">Exatlón Estados Unidos</title>
         <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
@@ -5567,7 +5555,7 @@
             <value>TVPG</value>
         </rating>
     </programme>
-    <programme start="20261220210000 -0500" stop="20261220230000 -0500" channel="Telemundo.us">
+    <programme start="20261220210800 -0500" stop="20261220230000 -0500" channel="Telemundo.us">
         <title lang="es">La vida ideal</title>
     </programme>
     <programme start="20261220230000 -0500" stop="20261220233000 -0500" channel="Telemundo.us">
