@@ -4880,6 +4880,8 @@
     <programme start="20261217003000 -0500" stop="20261217013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -4887,6 +4889,8 @@
     <programme start="20261217013000 -0500" stop="20261217020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Después de conocer al joven que asesinó a su hija, siente afinidad por él, lo perdona a tal punto que desea adoptar a su niño. Francisco, padre de la víctima, se opone rotundamente.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -4921,6 +4925,8 @@
     <programme start="20261217050000 -0500" stop="20261217053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Alejandro denunció a su amigo Antonio en inmigración porque es indocumentado, y le dieron su puesto en la empresa.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5032,7 +5038,7 @@
     </programme>
     <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="Telemundo.us">
         <title lang="es">Exatlón Estados Unidos</title>
-        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <desc lang="es">La fuerza roja celebra, y el equipo azul analiza sus fallas, con Hugo devastado. Erika y Dennhi tienen roces que avivan su rivalidad, mientras la competencia se activa en el Circuito Acuático.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
         <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
         <rating>
@@ -5042,7 +5048,7 @@
     <programme start="20261217210000 -0500" stop="20261217220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5051,6 +5057,8 @@
     <programme start="20261217220000 -0500" stop="20261217230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5076,6 +5084,8 @@
     <programme start="20261218003000 -0500" stop="20261218013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5083,6 +5093,8 @@
     <programme start="20261218013000 -0500" stop="20261218020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Omar no quiere mantener a su esposa porque descubrió que ella le ha sido infiel durante todo el matrimonio.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5117,6 +5129,8 @@
     <programme start="20261218050000 -0500" stop="20261218053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Lourdes salió de su país dejando a su hijo en manos del hombre que la ha maltratado y torturado. Ahora descubre que ese hombre también está aquí en Estados Unidos y ella los busca porque quiere denunciar el maltrato y recuperar a su hijo.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5228,7 +5242,7 @@
     </programme>
     <programme start="20261218190000 -0500" stop="20261218210000 -0500" channel="Telemundo.us">
         <title lang="es">Exatlón Estados Unidos</title>
-        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <desc lang="es">La sentencia llega por partida doble y dos competidores se suman a la lista negra. Junior y Hugo discuten y exponen sus diferencias. La guerra entre oponentes exige más esfuerzo y energía.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
         <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
         <rating>
@@ -5238,7 +5252,7 @@
     <programme start="20261218210000 -0500" stop="20261218220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5247,6 +5261,8 @@
     <programme start="20261218220000 -0500" stop="20261218230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5385,8 +5401,10 @@
         <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Roma busca romper su racha de dos derrotas y Juventus puestos europeos.</desc>
     </programme>
     <programme start="20261219170000 -0500" stop="20261219180000 -0500" channel="Telemundo.us">
-        <title lang="es">Acércate a Rocío</title>
-        <desc lang="es">Carlos acusa a Esperanza de entrometerse en la relación entre él y su abuelo, asegura que tuvo que mudarse de la casa. Ella pasó de ser la trabajadora doméstica a convertirse en su novia.</desc>
+        <title lang="es">Sin senos sí hay paraíso</title>
+        <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
         </rating>
