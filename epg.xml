@@ -5612,6 +5612,8 @@
     <programme start="20261221023000 -0500" stop="20261221030000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Marcela casi se ahoga con una cola de sirena, Yenny promociona el producto que vende y, por casi provocar la muerte de la niña, ahora enfrenta una demanda.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5633,6 +5635,8 @@
     <programme start="20261221050000 -0500" stop="20261221053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Fue abusado por un policía que hizo lo mismo con sus compañeros de trabajo, cree que su jefa los vendió.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5755,7 +5759,7 @@
     <programme start="20261221210000 -0500" stop="20261221220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5764,6 +5768,8 @@
     <programme start="20261221220000 -0500" stop="20261221230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6148,7 +6154,7 @@
     </programme>
     <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
-        <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico, la trata y portales de modelos webcam.</desc>
+        <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
