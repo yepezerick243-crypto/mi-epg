@@ -6425,8 +6425,6 @@
     <programme start="20261225050000 -0500" stop="20261225053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Macarruchi tiene en uno de sus apartamentos a la madre de un amigo, ella le prendió fuego por accidente. Los vecinos exigen que lo arreglen o que la saquen del condominio.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
