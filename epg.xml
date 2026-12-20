@@ -5288,8 +5288,6 @@
     <programme start="20261219003000 -0500" stop="20261219013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5297,8 +5295,6 @@
     <programme start="20261219013000 -0500" stop="20261219020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Milady tiene una condición que hace que todo su cuerpo huela a pescado. Su pareja, por amor, se eliminó el olfato, que es su medio de trabajo. Ella le pagó siendo infiel.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -5333,8 +5329,6 @@
     <programme start="20261219050000 -0500" stop="20261219053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Omar y Luis eran un matrimonio feliz, con un hijo, hasta que descubrieron un secreto aterrador.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5348,8 +5342,6 @@
     <programme start="20261219060000 -0500" stop="20261219063000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Dos parejas eran muy amigas, uno de ellos muere víctima de un disparo, y descubren una infidelidad. La viuda exige compensación económica por los daños ocasionados.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5389,20 +5381,14 @@
     <programme start="20261219090000 -0500" stop="20261219092500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261219092500 -0500" stop="20261219113000 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
         <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Leverkusen busca el liderato y Frankfurt puestos de UEFA Champions League.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596176/Bundesliga-4aa381_782d99569640224d2d9a165ae827cee51036d021.jpg" />
-        <url>https://www.telemundo.com/deportes/bundesliga</url>
     </programme>
     <programme start="20261219113000 -0500" stop="20261219122500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261219122500 -0500" stop="20261219143000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -5413,13 +5399,11 @@
     <programme start="20261219143000 -0500" stop="20261219170000 -0500" channel="Telemundo.us">
         <title lang="es">Italian Serie A Soccer</title>
         <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Roma busca romper su racha de dos derrotas y Juventus puestos europeos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596170/Serie-A-6d247b_b96bf66559069c4c447dce70a188cb73df67c96b.jpg" />
-        <url>https://www.telemundo.com/deportes/serie</url>
     </programme>
     <programme start="20261219170000 -0500" stop="20261219180000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5428,8 +5412,6 @@
     <programme start="20261219180000 -0500" stop="20261219183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Oscar exige invalidar la adopción de su hijo para llevárselo a Canadá. Frida, la madre biológica del bebé, firmó un contrato de vientre en alquiler con José Luis a espaldas del padre del menor.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5503,8 +5485,6 @@
     <programme start="20261220050000 -0500" stop="20261220053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Alejandro pide la custodia de su hermano para librarlo de su madre y su padrastro.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5549,14 +5529,10 @@
     <programme start="20261220090000 -0500" stop="20261220092500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261220092500 -0500" stop="20261220112500 -0500" channel="Telemundo.us">
         <title lang="es">Bundesliga Soccer</title>
         <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Freiburg busca el liderato y Stuttgart su segunda victoria al hilo.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596176/Bundesliga-4aa381_782d99569640224d2d9a165ae827cee51036d021.jpg" />
-        <url>https://www.telemundo.com/deportes/bundesliga</url>
     </programme>
     <programme start="20261220112500 -0500" stop="20261220133000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -5567,20 +5543,14 @@
     <programme start="20261220133000 -0500" stop="20261220140000 -0500" channel="Telemundo.us">
         <title lang="es">3er Tiempo</title>
         <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596169/Tercer-Tiempo-e22465_9b4a727378c2d1f2b6dfb6463201a17c23741582.jpg" />
-        <url>https://www.telemundo.com/deportes/tercer-tiempo</url>
     </programme>
     <programme start="20261220140000 -0500" stop="20261220143000 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261220143000 -0500" stop="20261220170000 -0500" channel="Telemundo.us">
         <title lang="es">Italian Serie A Soccer</title>
         <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Atalanta busca su segunda victoria al hilo y Napoli romper su racha de tres partidos sin ganar.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596170/Serie-A-6d247b_b96bf66559069c4c447dce70a188cb73df67c96b.jpg" />
-        <url>https://www.telemundo.com/deportes/serie</url>
     </programme>
     <programme start="20261220170000 -0500" stop="20261220180000 -0500" channel="Telemundo.us">
         <title lang="es">Acércate a Rocío</title>
@@ -5592,8 +5562,6 @@
     <programme start="20261220180000 -0500" stop="20261220183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Reclama la custodia de sus sobrinos. La madre dice ser alcohólica recuperada, pero bebe con una jeringa.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5644,6 +5612,8 @@
     <programme start="20261221023000 -0500" stop="20261221030000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Marcela casi se ahoga con una cola de sirena, Yenny promociona el producto que vende y, por casi provocar la muerte de la niña, ahora enfrenta una demanda.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5665,6 +5635,8 @@
     <programme start="20261221050000 -0500" stop="20261221053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Fue abusado por un policía que hizo lo mismo con sus compañeros de trabajo, cree que su jefa los vendió.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5787,7 +5759,7 @@
     <programme start="20261221210000 -0500" stop="20261221220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5796,6 +5768,8 @@
     <programme start="20261221220000 -0500" stop="20261221230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
