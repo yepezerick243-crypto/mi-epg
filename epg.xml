@@ -5803,6 +5803,8 @@
     <programme start="20261222003000 -0500" stop="20261222013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5810,6 +5812,8 @@
     <programme start="20261222013000 -0500" stop="20261222020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Cuando César vino a EE.UU., dejó a su esposa atrás con la esperanza de traerla, pero no lo hizo. Ahora que Alejandra llegó, descubre que su marido vive con otra mujer y tienen un restaurante.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5844,6 +5848,8 @@
     <programme start="20261222050000 -0500" stop="20261222053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Viva Selena es una niña con síndrome de Down que quiere ser cheerleader y Laura la sacó de la academia por ser diferente, algo con lo que Ingrid, la otra dueña, no está para nada de acuerdo.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5887,6 +5893,8 @@
     <programme start="20261222113000 -0500" stop="20261222120000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Tony y Welinton buscaron a Anthony por su imagen, pero la realidad era otra. Además, Alba quiere que su esposo Tomás fabrique muñecas sin cabello, pero él piensa que no es buen negocio.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -5894,6 +5902,8 @@
     <programme start="20261222120000 -0500" stop="20261222123000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El hermano de Víctor se suicidó porque su novia publicó un video en el que anunció que se quitaría la vida. En otro caso, Bárbara no tiene papeles, estaba en el barco de Bilys y la deportaron.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -5971,7 +5981,7 @@
     <programme start="20261222210000 -0500" stop="20261222220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -5980,6 +5990,8 @@
     <programme start="20261222220000 -0500" stop="20261222230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6005,6 +6017,8 @@
     <programme start="20261223003000 -0500" stop="20261223013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6012,6 +6026,8 @@
     <programme start="20261223013000 -0500" stop="20261223020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La esposa de Gabriel y su hijo desaparecen luego de tener un incidente con él, quien la apuñaló en una pierna. Ahora, él presiona para ubicarlos, pero su cuñada se resiste a dar información.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6042,6 +6058,8 @@
     <programme start="20261223050000 -0500" stop="20261223053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El padre de Catalina está moribundo y ella quiere visitarlo, pero no puede, él tiene una orden de alejamiento sometida por su madre. El hombre violó a su propia hija, pero ella no lo recuerda.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6052,7 +6070,13 @@
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
         <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
     </programme>
-    <programme start="20261223060000 -0500" stop="20261223070000 -0500" channel="Telemundo.us">
+    <programme start="20261223060000 -0500" stop="20261223063000 -0500" channel="Telemundo.us">
+        <title lang="es">Al rojo vivo</title>
+        <desc lang="es">La revista noticiosa que define la agenda de la televisión en español en EE. UU. Se caracteriza por ofrecer, antes que nadie, historias que cautivan al público hispano y por presentarlas en un formato innovador que resalta el aspecto humano.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2020/10/23/02_arv_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/al-rojo-vivo</url>
+    </programme>
+    <programme start="20261223063000 -0500" stop="20261223070000 -0500" channel="Telemundo.us">
         <title lang="es">Al rojo vivo</title>
         <desc lang="es">La revista noticiosa que define la agenda de la televisión en español en EE. UU. Se caracteriza por ofrecer, antes que nadie, historias que cautivan al público hispano y por presentarlas en un formato innovador que resalta el aspecto humano.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2020/10/23/02_arv_220x228.jpg" />
@@ -6163,7 +6187,7 @@
     <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -6172,6 +6196,8 @@
     <programme start="20261223220000 -0500" stop="20261223230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6197,6 +6223,8 @@
     <programme start="20261224003000 -0500" stop="20261224013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6204,6 +6232,8 @@
     <programme start="20261224013000 -0500" stop="20261224020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6238,6 +6268,8 @@
     <programme start="20261224050000 -0500" stop="20261224053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Alejandra y Carmen se casan en Argentina, el hijo de Carmen se enamora, contrae matrimonio con su madrastra y al descubrir que ellas son pareja se emborracha, sufre un accidente y muere.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6393,6 +6425,8 @@
     <programme start="20261225050000 -0500" stop="20261225053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Macarruchi tiene en uno de sus apartamentos a la madre de un amigo, ella le prendió fuego por accidente. Los vecinos exigen que lo arreglen o que la saquen del condominio.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6536,6 +6570,8 @@
     <programme start="20261226003000 -0500" stop="20261226010000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Alejandra demanda a César, su perro la atacó cuando ella sacaba del agua a su hijo para llevarlo a la orilla, él afirma que la mascota solo defendía al niño, supuestamente, maltratado.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6577,6 +6613,8 @@
     <programme start="20261226050000 -0500" stop="20261226053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El hijo de Rocío es víctima de bullying en la escuela, para tener pruebas ella le dio una grabadora, al ser descubierto, lo acusan de grabar sin permiso. La madre demanda a la institución.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6590,6 +6628,8 @@
     <programme start="20261226060000 -0500" stop="20261226063000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Catalina quiere visitar a su padre que agoniza, pero él la violó y existe una orden de alejamiento.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6673,6 +6713,8 @@
     <programme start="20261226180000 -0500" stop="20261226183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Salomé sube un video donde su vecina María parece besar a otra mujer, las imágenes las ve mucha gente y ahora ella está a punto de perder su matrimonio por un malentendido.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6698,6 +6740,177 @@
         <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
     </programme>
     <programme start="20261226233000 -0500" stop="20261227000000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo en la noche</title>
+        <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
+    </programme>
+    <programme start="20261227000000 -0500" stop="20261227003000 -0500" channel="Telemundo.us">
+        <title lang="es">El pelotazo</title>
+        <desc lang="es">La nueva e innovadora apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y polémica. Seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2025/05/01/22352395_omni_el_pelotazo_500x500_t.com_thumbnail.jpg" />
+        <url>https://www.telemundo.com/deportes/el-pelotazo</url>
+    </programme>
+    <programme start="20261227003000 -0500" stop="20261227013000 -0500" channel="Telemundo.us">
+        <title lang="es">El doctor del pueblo</title>
+        <desc lang="es">Gaby, presionada por la víspera de sus 15 años y acomplejada por el desarrollo exagerado de sus senos, se automedica y se enferma de bulimia nerviosa. Solo "El Doctor del Pueblo" podrá salvarla.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2023/11/06/31905674302-1080pnbcstations_0.jpg" />
+        <url>https://www.telemundo.com/shows/el-doctor-del-pueblo</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261227013000 -0500" stop="20261227023000 -0500" channel="Telemundo.us">
+        <title lang="es">Acércate a Rocío</title>
+        <desc lang="es">Hablar de los problemas es el primer paso para superarlos y, por eso, Rocío trae un programa único para hablar de las preocupaciones de cada día y, en conjunto, encontrar una solución.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261227023000 -0500" stop="20261227050000 -0500" channel="Telemundo.us">
+        <title lang="es">Live Free or Die Hard</title>
+        <desc lang="es">El detective McClane debe detener a un grupo terrorista que pretende colapsar la infraestructura tecnológica de Estados Unidos.</desc>
+    </programme>
+    <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Oscar se quedó dormido en una fiesta, en el bote de su amigo. Al despertar, descubrió que su esposa y su amigo estaban teniendo relaciones sexuales en medio del mar. Ahora, quiere que su esposa y su amigo paguen por lo sucedido.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261227053000 -0500" stop="20261227060000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261227060000 -0500" stop="20261227063000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261227063000 -0500" stop="20261227070000 -0500" channel="Telemundo.us">
+        <title lang="es">My Biotin: Avance en belleza, cabello con más volumen, piel más suave</title>
+        <desc lang="es">Descubra por qué tantas personas eligen esta avanzada fórmula de belleza con una biotina de última generación diseñada para apoyar un cabello más abundante, una piel saludable y uñas hermosas.</desc>
+    </programme>
+    <programme start="20261227070000 -0500" stop="20261227073000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261227073000 -0500" stop="20261227080000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261227080000 -0500" stop="20261227083000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20261227083000 -0500" stop="20261227085500 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
+        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
+    </programme>
+    <programme start="20261227085500 -0500" stop="20261227110000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 17 de la temporada 2026-27 de la Premier League. Coventry City se enfrenta a Chelsea. Desde el Coventry Building Society Arena.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20261227110000 -0500" stop="20261227133000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 17 de la temporada 2026-27 de la Premier League. Manchester United se enfrenta a Nottingham Forest. Desde el estadio Old Trafford.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20261227133000 -0500" stop="20261227135500 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
+        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
+    </programme>
+    <programme start="20261227135500 -0500" stop="20261227160000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 17 de la temporada 2026-27 de la Premier League. Crystal Palace se enfrenta a Arsenal. Desde el estadio Selhurst Park.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20261227160000 -0500" stop="20261227163000 -0500" channel="Telemundo.us">
+        <title lang="es">3er Tiempo</title>
+        <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596169/Tercer-Tiempo-e22465_9b4a727378c2d1f2b6dfb6463201a17c23741582.jpg" />
+        <url>https://www.telemundo.com/deportes/tercer-tiempo</url>
+    </programme>
+    <programme start="20261227163000 -0500" stop="20261227180000 -0500" channel="Telemundo.us">
+        <title lang="es">Parker</title>
+        <desc lang="es">Un ladrón es traicionado por su propia banda, quienes lo abandonan a su suerte y lo dan por muerto. Si embargo, sobrevive y, con la ayuda de una infiltrada, promete vengarse y apropiarse del botín que robaron sus antiguos camaradas.</desc>
+        <rating>
+            <value>r</value>
+        </rating>
+    </programme>
+    <programme start="20261227180000 -0500" stop="20261227183000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Isabella y su novio van a un club de intercambio de parejas donde ella bebe algo, un medicamento que usan como droga llamado GHB, no recuerda mucho, pero cree que la violaron entre dos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261227183000 -0500" stop="20261227190000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20261227190000 -0500" stop="20261227195800 -0500" channel="Telemundo.us">
+        <title lang="es">Exatlón Estados Unidos</title>
+        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
+        <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261227195800 -0500" stop="20261227220000 -0500" channel="Telemundo.us">
+        <title lang="es">Exatlón Estados Unidos</title>
+        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
+        <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="Telemundo.us">
+        <title lang="es">Pica y se extiende</title>
+        <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20261227230000 -0500" stop="20261227233000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20261227233000 -0500" stop="20261228000000 -0500" channel="Telemundo.us">
         <title lang="es">Noticias Telemundo en la noche</title>
         <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
