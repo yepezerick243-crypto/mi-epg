@@ -6685,11 +6685,8 @@
         <desc lang="es">Una mirada a la flora, fauna y los ecosistemas que componen la naturaleza del lugar que los humanos llaman hogar, el planeta Tierra.</desc>
     </programme>
     <programme start="20261226113000 -0500" stop="20261226120000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20261226120000 -0500" stop="20261226143000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6774,8 +6771,6 @@
     <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Oscar se quedó dormido en una fiesta, en el bote de su amigo. Al despertar, descubrió que su esposa y su amigo estaban teniendo relaciones sexuales en medio del mar. Ahora, quiere que su esposa y su amigo paguen por lo sucedido.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6799,11 +6794,8 @@
         <desc lang="es">Descubra por qué tantas personas eligen esta avanzada fórmula de belleza con una biotina de última generación diseñada para apoyar un cabello más abundante, una piel saludable y uñas hermosas.</desc>
     </programme>
     <programme start="20261227070000 -0500" stop="20261227073000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20261227073000 -0500" stop="20261227080000 -0500" channel="Telemundo.us">
         <title lang="es">Paid Programming</title>
@@ -6813,17 +6805,12 @@
         </rating>
     </programme>
     <programme start="20261227080000 -0500" stop="20261227083000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
     </programme>
     <programme start="20261227083000 -0500" stop="20261227085500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227085500 -0500" stop="20261227110000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6840,8 +6827,6 @@
     <programme start="20261227133000 -0500" stop="20261227135500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227135500 -0500" stop="20261227160000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6852,8 +6837,6 @@
     <programme start="20261227160000 -0500" stop="20261227163000 -0500" channel="Telemundo.us">
         <title lang="es">3er Tiempo</title>
         <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596169/Tercer-Tiempo-e22465_9b4a727378c2d1f2b6dfb6463201a17c23741582.jpg" />
-        <url>https://www.telemundo.com/deportes/tercer-tiempo</url>
     </programme>
     <programme start="20261227163000 -0500" stop="20261227180000 -0500" channel="Telemundo.us">
         <title lang="es">Parker</title>
@@ -6865,8 +6848,6 @@
     <programme start="20261227180000 -0500" stop="20261227183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Isabella y su novio van a un club de intercambio de parejas donde ella bebe algo, un medicamento que usan como droga llamado GHB, no recuerda mucho, pero cree que la violaron entre dos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -6898,7 +6879,7 @@
     <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="Telemundo.us">
         <title lang="es">Pica y se extiende</title>
         <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
         <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
         <rating>
             <value>TV14</value>
