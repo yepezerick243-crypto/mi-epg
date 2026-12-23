@@ -6017,6 +6017,8 @@
     <programme start="20261223003000 -0500" stop="20261223013000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6024,6 +6026,8 @@
     <programme start="20261223013000 -0500" stop="20261223020000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La esposa de Gabriel y su hijo desaparecen luego de tener un incidente con él, quien la apuñaló en una pierna. Ahora, él presiona para ubicarlos, pero su cuñada se resiste a dar información.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6054,6 +6058,8 @@
     <programme start="20261223050000 -0500" stop="20261223053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El padre de Catalina está moribundo y ella quiere visitarlo, pero no puede, él tiene una orden de alejamiento sometida por su madre. El hombre violó a su propia hija, pero ella no lo recuerda.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6181,7 +6187,7 @@
     <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -6190,6 +6196,8 @@
     <programme start="20261223220000 -0500" stop="20261223230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6784,8 +6792,8 @@
         </rating>
     </programme>
     <programme start="20261227063000 -0500" stop="20261227070000 -0500" channel="Telemundo.us">
-        <title lang="es">My Biotin: Avance en belleza, cabello con más volumen, piel más suave</title>
-        <desc lang="es">Descubra por qué tantas personas eligen esta avanzada fórmula de belleza con una biotina de última generación diseñada para apoyar un cabello más abundante, una piel saludable y uñas hermosas.</desc>
+        <title lang="es">Muévete sin dolor ¿Rigidez? Solución desde la raíz</title>
+        <desc lang="es">JointGel actúa en el origen de la rigidez, no solo en los síntomas. Ayuda a reconstruir cartílago, fortalecer tejidos y recuperar un movimiento cómodo para seguir activo.</desc>
     </programme>
     <programme start="20261227070000 -0500" stop="20261227073000 -0500" channel="Telemundo.us">
         <title lang="es">Mercy Ships</title>
@@ -6924,8 +6932,6 @@
     <programme start="20261228023000 -0500" stop="20261228030000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Omary y Stefany son dos profesionales venezolanas que han tenido que ir a Colombia a prostituirse por la terrible situación que existe en su país. Pero las prostitutas colombianas no las quieren porque cobran más barato.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6940,7 +6946,7 @@
     <programme start="20261228040000 -0500" stop="20261228050000 -0500" channel="Telemundo.us">
         <title lang="es">Pica y se extiende</title>
         <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
         <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
         <rating>
             <value>TV14</value>
@@ -6949,8 +6955,6 @@
     <programme start="20261228050000 -0500" stop="20261228053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7073,7 +7077,7 @@
     <programme start="20261228210000 -0500" stop="20261228220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico, la trata y portales de modelos webcam.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -7082,8 +7086,6 @@
     <programme start="20261228220000 -0500" stop="20261228230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
