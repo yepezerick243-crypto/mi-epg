@@ -6419,8 +6419,6 @@
     <programme start="20261225050000 -0500" stop="20261225053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Macarruchi tiene en uno de sus apartamentos a la madre de un amigo, ella le prendió fuego por accidente. Los vecinos exigen que lo arreglen o que la saquen del condominio.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6564,8 +6562,6 @@
     <programme start="20261226003000 -0500" stop="20261226010000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Alejandra demanda a César, su perro la atacó cuando ella sacaba del agua a su hijo para llevarlo a la orilla, él afirma que la mascota solo defendía al niño, supuestamente, maltratado.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6607,8 +6603,6 @@
     <programme start="20261226050000 -0500" stop="20261226053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">El hijo de Rocío es víctima de bullying en la escuela, para tener pruebas ella le dio una grabadora, al ser descubierto, lo acusan de grabar sin permiso. La madre demanda a la institución.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6622,8 +6616,6 @@
     <programme start="20261226060000 -0500" stop="20261226063000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Catalina quiere visitar a su padre que agoniza, pero él la violó y existe una orden de alejamiento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6704,8 +6696,6 @@
     <programme start="20261226180000 -0500" stop="20261226183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La hija de Salomé sube un video donde su vecina María parece besar a otra mujer, las imágenes las ve mucha gente y ahora ella está a punto de perder su matrimonio por un malentendido.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6765,8 +6755,6 @@
     <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Oscar se quedó dormido en una fiesta, en el bote de su amigo. Al despertar, descubrió que su esposa y su amigo estaban teniendo relaciones sexuales en medio del mar. Ahora, quiere que su esposa y su amigo paguen por lo sucedido.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6807,8 +6795,6 @@
     <programme start="20261227083000 -0500" stop="20261227085500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227085500 -0500" stop="20261227110000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6825,8 +6811,6 @@
     <programme start="20261227133000 -0500" stop="20261227135500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
-        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227135500 -0500" stop="20261227160000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6837,8 +6821,6 @@
     <programme start="20261227160000 -0500" stop="20261227163000 -0500" channel="Telemundo.us">
         <title lang="es">3er Tiempo</title>
         <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596169/Tercer-Tiempo-e22465_9b4a727378c2d1f2b6dfb6463201a17c23741582.jpg" />
-        <url>https://www.telemundo.com/deportes/tercer-tiempo</url>
     </programme>
     <programme start="20261227163000 -0500" stop="20261227180000 -0500" channel="Telemundo.us">
         <title lang="es">Parker</title>
@@ -6850,8 +6832,6 @@
     <programme start="20261227180000 -0500" stop="20261227183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Isabella y su novio van a un club de intercambio de parejas donde ella bebe algo, un medicamento que usan como droga llamado GHB, no recuerda mucho, pero cree que la violaron entre dos.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -6883,7 +6863,7 @@
     <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="Telemundo.us">
         <title lang="es">Pica y se extiende</title>
         <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
         <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
         <rating>
             <value>TV14</value>
@@ -7105,8 +7085,6 @@
     <programme start="20261229003000 -0500" stop="20261229010000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Rainel tiene una escuela de magia, pero en realidad enseña cómo robar, por ello estuvo detenido y le cerraron el negocio. Messari, su pareja, reclama su dinero que él se llevó de la casa.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7148,8 +7126,6 @@
     <programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Gabriela culpa a su ex de la muerte de su hija; prepara una venganza.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
-        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7265,7 +7241,7 @@
     <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -7274,8 +7250,6 @@
     <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
-        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
