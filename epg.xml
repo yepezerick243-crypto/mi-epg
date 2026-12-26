@@ -7509,6 +7509,8 @@
     <programme start="20261231003000 -0500" stop="20261231010000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Isabela, con ayuda de su esposo, adopta a su hermana, supuestamente para ayudarla porque su padre la violaba, pero en realidad intenta quedarse con la herencia y quiere desalojarla.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7550,6 +7552,8 @@
     <programme start="20261231050000 -0500" stop="20261231053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Indira tenía un noviazgo con el hijo de Gema, cuenta que el chico era agresivo, que la obligó a tener sexo, pero el joven murió y no puede declarar. Hay sospechas de que ella lo planeó todo.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
