@@ -6765,6 +6765,8 @@
     <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Oscar se quedó dormido en una fiesta, en el bote de su amigo. Al despertar, descubrió que su esposa y su amigo estaban teniendo relaciones sexuales en medio del mar. Ahora, quiere que su esposa y su amigo paguen por lo sucedido.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6805,6 +6807,8 @@
     <programme start="20261227083000 -0500" stop="20261227085500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
+        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227085500 -0500" stop="20261227110000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6821,6 +6825,8 @@
     <programme start="20261227133000 -0500" stop="20261227135500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
         <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598515/Futbol-Estelar-2-bdb915_67772fe7c1ddf444ecf8a6ce7dd0e32cf8518d84.jpg" />
+        <url>https://www.telemundo.com/deportes/futbol-estelar</url>
     </programme>
     <programme start="20261227135500 -0500" stop="20261227160000 -0500" channel="Telemundo.us">
         <title lang="es">Premier League Soccer</title>
@@ -6831,6 +6837,8 @@
     <programme start="20261227160000 -0500" stop="20261227163000 -0500" channel="Telemundo.us">
         <title lang="es">3er Tiempo</title>
         <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/596169/Tercer-Tiempo-e22465_9b4a727378c2d1f2b6dfb6463201a17c23741582.jpg" />
+        <url>https://www.telemundo.com/deportes/tercer-tiempo</url>
     </programme>
     <programme start="20261227163000 -0500" stop="20261227180000 -0500" channel="Telemundo.us">
         <title lang="es">Parker</title>
@@ -6842,6 +6850,8 @@
     <programme start="20261227180000 -0500" stop="20261227183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Isabella y su novio van a un club de intercambio de parejas donde ella bebe algo, un medicamento que usan como droga llamado GHB, no recuerda mucho, pero cree que la violaron entre dos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TVPG</value>
         </rating>
@@ -6873,7 +6883,7 @@
     <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="Telemundo.us">
         <title lang="es">Pica y se extiende</title>
         <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
         <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
         <rating>
             <value>TV14</value>
@@ -6916,6 +6926,8 @@
     <programme start="20261228023000 -0500" stop="20261228030000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Omary y Stefany son dos profesionales venezolanas que han tenido que ir a Colombia a prostituirse por la terrible situación que existe en su país. Pero las prostitutas colombianas no las quieren porque cobran más barato.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -6930,7 +6942,7 @@
     <programme start="20261228040000 -0500" stop="20261228050000 -0500" channel="Telemundo.us">
         <title lang="es">Pica y se extiende</title>
         <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-07/543962/default-img-220x226-Clq9WPR2-2f9ea2_ef13aff84719f1b592449135407d8db05fce05d5.png" />
         <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
         <rating>
             <value>TV14</value>
@@ -6939,6 +6951,8 @@
     <programme start="20261228050000 -0500" stop="20261228053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7061,7 +7075,7 @@
     <programme start="20261228210000 -0500" stop="20261228220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -7070,6 +7084,8 @@
     <programme start="20261228220000 -0500" stop="20261228230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7095,6 +7111,8 @@
     <programme start="20261229003000 -0500" stop="20261229010000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Rainel tiene una escuela de magia, pero en realidad enseña cómo robar, por ello estuvo detenido y le cerraron el negocio. Messari, su pareja, reclama su dinero que él se llevó de la casa.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7136,6 +7154,8 @@
     <programme start="20261229050000 -0500" stop="20261229053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Gabriela culpa a su ex de la muerte de su hija; prepara una venganza.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7251,7 +7271,7 @@
     <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -7260,6 +7280,8 @@
     <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7647,6 +7669,8 @@
     <programme start="20270101043000 -0500" stop="20270101050000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7654,6 +7678,8 @@
     <programme start="20270101050000 -0500" stop="20270101053000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">Un accidente camino a la boda mandó al novio al hospital, ahora hay que tomar decisiones sobre su pierna, tiene el fémur destrozado, hay dos opciones: amputarla o ponerle una prótesis.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7661,6 +7687,8 @@
     <programme start="20270101053000 -0500" stop="20270101060000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">José Ángel quiere romper el contrato de alquiler que tiene porque no puede seguir viviendo en ese apartamento donde ocurren eventos paranormales, las cosas se mueven sola y hasta siente presencia de entes extraños.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7744,6 +7772,8 @@
     <programme start="20270101180000 -0500" stop="20270101183000 -0500" channel="Telemundo.us">
         <title lang="es">Caso cerrado</title>
         <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/10/17/02_cc_220x228.jpg" />
+        <url>https://www.telemundo.com/shows/caso-cerrado</url>
         <rating>
             <value>TV14</value>
         </rating>
@@ -7766,7 +7796,7 @@
     <programme start="20270101210000 -0500" stop="20270101215000 -0500" channel="Telemundo.us">
         <title lang="es">Sin senos sí hay paraíso</title>
         <desc lang="es">Catalina y Titi luchan por su amor ante la implacable guerra desatada por la Diabla y la poderosa red liderada por Israel Montero, ligada al narcotráfico.</desc>
-        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2018/05/15/02_sssshp3_220x228.jpg" />
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598857/59176SSSHP4BENTO360x36072dpi-7a677e_a620fad47b4c1838fc6d5be44e53169386908f3d.png" />
         <url>https://www.telemundo.com/shows/sin-senos-si-hay-paraiso</url>
         <rating>
             <value>TV14</value>
@@ -7778,6 +7808,8 @@
     <programme start="20270101220000 -0500" stop="20270101230000 -0500" channel="Telemundo.us">
         <title lang="es">Leyla: Hayat... Aşk... Adalet...</title>
         <desc lang="es">Leyla pierde a su madre a temprana edad y su vida cambia cuando su padre se casa con otra mujer. Abandonada por Nur, su cruel madrastra, años después regresa para vengarse de ella.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/i/rockcms/2026-12/598859/LEYLAProgramingGuideImage220x228-3c9344_366b8c0995dc26028bd50c2624934e942d9210ef.png" />
+        <url>https://www.telemundo.com/shows/leyla</url>
         <rating>
             <value>TV14</value>
         </rating>
