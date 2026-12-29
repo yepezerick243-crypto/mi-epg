@@ -7950,4 +7950,185 @@
         <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
         <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
     </programme>
+    <programme start="20270103000000 -0500" stop="20270103003000 -0500" channel="Telemundo.us">
+        <title lang="es">El pelotazo</title>
+        <desc lang="es">La nueva e innovadora apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y polémica. Seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2025/05/01/22352395_omni_el_pelotazo_500x500_t.com_thumbnail.jpg" />
+        <url>https://www.telemundo.com/deportes/el-pelotazo</url>
+    </programme>
+    <programme start="20270103003000 -0500" stop="20270103023000 -0500" channel="Telemundo.us">
+        <title lang="es">Behind Enemy Lines</title>
+        <desc lang="es">Soldados serbios persiguen al piloto de un avión norteamericano que fue derribado por grabar evidencia de crímenes de guerra.</desc>
+    </programme>
+    <programme start="20270103023000 -0500" stop="20270103043000 -0500" channel="Telemundo.us">
+        <title lang="es">Mi querido viejo</title>
+        <desc lang="es">Un cantante famoso pierde contacto con su hijo después de su divorcio, pero, a pesar del odio que sembró su madre, el muchacho decide seguir los pasos de su padre en la música.</desc>
+    </programme>
+    <programme start="20270103043000 -0500" stop="20270103050000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo en la noche</title>
+        <desc lang="es">Noticias Telemundo en la noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_noche_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche</url>
+    </programme>
+    <programme start="20270103050000 -0500" stop="20270103053000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">Yuly quiere emanciparse de su mamá y que además corra con sus gastos, porque la espía, usa unos lentes que en realidad tienen una cámara secreta con la que graba todos sus movimientos.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20270103053000 -0500" stop="20270103060000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103060000 -0500" stop="20270103063000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103063000 -0500" stop="20270103070000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103070000 -0500" stop="20270103073000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103073000 -0500" stop="20270103080000 -0500" channel="Telemundo.us">
+        <title lang="es">Paid Programming</title>
+        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103080000 -0500" stop="20270103083000 -0500" channel="Telemundo.us">
+        <title lang="es">Wild Child</title>
+        <desc lang="es">Desde camellos hasta coyotes, conoce a las crías de animales que desafían el calor extremo y se adaptan a algunos de los lugares más abrasadores del planeta, desde su nacimiento.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103083000 -0500" stop="20270103090000 -0500" channel="Telemundo.us">
+        <title lang="es">Earth Odyssey With Dylan Dreyer</title>
+        <desc lang="es">Majestuosos mamíferos como el rinoceronte, el elefante indio y el escurridizo panda rojo habitan diversos ecosistemas que convierten a India en uno de los refugios más fascinantes del planeta.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103090000 -0500" stop="20270103093000 -0500" channel="Telemundo.us">
+        <title lang="es">Harlem Globetrotters: Play It Forward</title>
+        <desc lang="es">Bulldog, Wham y TNT se unen a los veteranos en un encuentro extraordinario con tiburones ballena en Atlanta. Torch y Jet se divierten al remezclar el tema musical de los Trotamundos.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103093000 -0500" stop="20270103100000 -0500" channel="Telemundo.us">
+        <title lang="es">The Great American Journey</title>
+        <desc lang="es">Durante 250 años, personas, lugares, ideas y descubrimientos han dado forma a Estados Unidos. Un viaje por su historia, cultura, innovación y tradiciones que definen al país.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103100000 -0500" stop="20270103103000 -0500" channel="Telemundo.us">
+        <title lang="es">Mutual of Omaha's Wild Kingdom Protecting the Wild</title>
+        <desc lang="es">En Churchill, Manitoba, la Dra. Rae y Peter se conectan con los carnívoros más grandes de Norteamérica, los osos polares, animales árticos que enfrentan inmensos desafíos para sobrevivir.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103103000 -0500" stop="20270103110000 -0500" channel="Telemundo.us">
+        <title lang="es">Mutual of Omaha's Wild Kingdom Protecting the Wild</title>
+        <desc lang="es">La Gran Barrera de Coral, la estructura viviente más grande del planeta, revela su belleza y fragilidad mientras avanzan proyectos para restaurar corales y rehabilitar tortugas marinas heridas.</desc>
+        <rating>
+            <value>TVG</value>
+        </rating>
+    </programme>
+    <programme start="20270103110000 -0500" stop="20270103133000 -0500" channel="Telemundo.us">
+        <title lang="es">Premier League Soccer</title>
+        <desc lang="es">Jornada 19 de la temporada 2026-27 de la Premier League. Manchester City se enfrenta a Tottenham Hotspur. Desde el estadio Etihad.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2019/04/01/02_premierleague_220x228_0.jpg" />
+        <url>https://www.telemundo.com/deportes/premier-league</url>
+    </programme>
+    <programme start="20270103133000 -0500" stop="20270103140000 -0500" channel="Telemundo.us">
+        <title lang="es">3er Tiempo</title>
+        <desc lang="es">Análisis, resúmenes y entrevistas exclusivas con expertos.</desc>
+    </programme>
+    <programme start="20270103140000 -0500" stop="20270103143000 -0500" channel="Telemundo.us">
+        <title lang="es">Fútbol estelar</title>
+        <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    </programme>
+    <programme start="20270103143000 -0500" stop="20270103170000 -0500" channel="Telemundo.us">
+        <title lang="es">Italian Serie A Soccer</title>
+        <desc lang="es">Desde el Estadio Renato Dall'Ara, en Bolonia, Emilia-Romaña, Italia.</desc>
+    </programme>
+    <programme start="20270103170000 -0500" stop="20270103180000 -0500" channel="Telemundo.us">
+        <title lang="es">Acércate a Rocío</title>
+        <desc lang="es">Norma está preocupada y molesta porque su hija Liz vende fotos íntimas e involucra a su hermana menor. La joven, por su parte, solo le interesa el dinero, sin importar el riesgo.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20270103180000 -0500" stop="20270103183000 -0500" channel="Telemundo.us">
+        <title lang="es">Caso cerrado</title>
+        <desc lang="es">La doctora Ana María Polo interviene en batallas legales que afectan a los latinos. Como en una corte, las partes presentan testigos y evidencias para que ella emita su decisión. Además, expertos contribuyen con sus conocimientos.</desc>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20270103183000 -0500" stop="20270103190000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20270103190000 -0500" stop="20270103195800 -0500" channel="Telemundo.us">
+        <title lang="es">Exatlón Estados Unidos</title>
+        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
+        <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20270103195800 -0500" stop="20270103220000 -0500" channel="Telemundo.us">
+        <title lang="es">Exatlón Estados Unidos</title>
+        <desc lang="es">Veinte atletas de alto rendimiento, que integran los equipos Rojo y Azul, están listos para darlo todo en la Arena de Campeones. Una batalla épica por la gloria y el premio de 400 mil dólares.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2023/09/28/exatlonallstarts_-s8_programing_guide_image_220x228.png" />
+        <url>https://www.telemundo.com/shows/exatlon-estados-unidos</url>
+        <rating>
+            <value>TVPG</value>
+        </rating>
+    </programme>
+    <programme start="20270103220000 -0500" stop="20270103230000 -0500" channel="Telemundo.us">
+        <title lang="es">Pica y se extiende</title>
+        <desc lang="es">Lo picante, sexi y controversial del entretenimiento y lo que sucede en los realities de Telemundo, con presentaciones en vivo y la participación de las celebridades más populares del momento.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/mpx/2024/01/16/CHEPEFORTUNA_S01_EP052_TLMD_800x450_2300103747896_0.jpg" />
+        <url>https://www.telemundo.com/shows/pica-y-se-extiende</url>
+        <rating>
+            <value>TV14</value>
+        </rating>
+    </programme>
+    <programme start="20270103230000 -0500" stop="20270103233000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
+    <programme start="20270103233000 -0500" stop="20270104000000 -0500" channel="Telemundo.us">
+        <title lang="es">Noticias Telemundo fin de semana</title>
+        <desc lang="es">Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+        <icon src="https://media-cldnry.s-nbcnews.com/image/upload/telemundocms/images/show_program/2021/09/27/noticiastelemundo_main_programing_guide_image_220x228.jpeg" />
+        <url>https://www.telemundo.com/noticias/edicion-noticias-telemundo</url>
+    </programme>
 </tv>
