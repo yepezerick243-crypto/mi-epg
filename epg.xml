@@ -7872,11 +7872,8 @@
         </rating>
     </programme>
     <programme start="20270102063000 -0500" stop="20270102070000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20270102070000 -0500" stop="20270102072500 -0500" channel="Telemundo.us">
         <title lang="es">Fútbol estelar</title>
@@ -7992,18 +7989,12 @@
         </rating>
     </programme>
     <programme start="20270103063000 -0500" stop="20270103070000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Mercy Ships</title>
+        <desc lang="es">Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.</desc>
     </programme>
     <programme start="20270103070000 -0500" stop="20270103073000 -0500" channel="Telemundo.us">
-        <title lang="es">Paid Programming</title>
-        <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-        <rating>
-            <value>TVG</value>
-        </rating>
+        <title lang="es">Operation Smile</title>
+        <desc lang="es">Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.</desc>
     </programme>
     <programme start="20270103073000 -0500" stop="20270103080000 -0500" channel="Telemundo.us">
         <title lang="es">Paid Programming</title>
